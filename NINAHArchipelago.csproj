@@ -1,0 +1,42 @@
+﻿<!--
+Filename: NINAHArchipelago.csproj
+Client Version: 1.0.0
+Author: DarklessEntropy
+Date: 12/23/2026
+Description: Archipelago Multiworld Randomizer client for 'No, I'm Not a Human'
+Status: In Development (Alpha)
+C# Version: 14.0
+-->
+
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GameDir>F:\Reinstalled Applications\steamapps\common\No, I'm not a Human</GameDir>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Archipelago.MultiClient.Net" Version="6.7.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- BepInEx 6 Core DLLs -->
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.Core.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\core\0Harmony.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\core\Il2CppInterop.Runtime.dll"><Private>false</Private></Reference>
+
+    <!-- Game Interop DLLs -->
+    <Reference Include="$(GameDir)\BepInEx\interop\Assembly-CSharp.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\interop\Il2Cppmscorlib.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\interop\UnityEngine.CoreModule.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\interop\UniTask.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\interop\YarnSpinner.Unity.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameDir)\BepInEx\interop\UnityEngine.UI.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+
+</Project>
