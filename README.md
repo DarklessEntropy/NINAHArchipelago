@@ -13,7 +13,7 @@ An Archipelago Multiworld Implementation for the game 'No, I'm Not a Human'.
 1. Create a .yaml file to define the settings for your slot. You can use the latest template .yaml file from [NINAHArchipelago Releases](#releases) to adjust your settings, or use the Options Creator located
    in the Archipelago launcher.
 
-2. Move your .yaml file to your players folder (Archipelago\Players\) and generate your Archipelago file using the Generate utility in the Archipelago launcher, or generate on the [Archipelago Website(https://archipelago.gg/generate).
+2. Move your .yaml file to your players folder (Archipelago\Players\) and generate your Archipelago file using the Generate utility in the Archipelago launcher, or generate on the [Archipelago Website](https://archipelago.gg/generate).
 
 3. Use the generated .zip file in the output folder (Archipelago\output\) if you generated locally to start a lobby on the Archipelago website, or host locally in the Archipelago launcher.
 
