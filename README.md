@@ -2,7 +2,7 @@
 An Archipelago Multiworld Implementation for the game 'No, I'm Not a Human'.
 
 ## Installation
-1. Download the latest release of BepInEx from [BepInEx Releases](https://github.com/BepInEx/BepInEx/releases) and extract the contents to your game folder (steam\steamapps\common\No, I'm not a Human\).
+1. Download the latest release of BepInEx from [BepInEx Releases](https://builds.bepinex.dev/projects/bepinex_be) and extract the contents to your game folder (steam\steamapps\common\No, I'm not a Human\).
    Launch the game once so that BepInEx generates its interop folder.
 
 2. Download the latest .zip file from [NINAHArchipelago Releases](https://github.com/DarklessEntropy/NINAHArchipelago/releases) and extract the contents to your game folder.
